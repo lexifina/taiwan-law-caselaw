@@ -1,0 +1,1 @@
+Built by Lexifina's twcaselaw scripts: fetch.py searches the Judicial Yuan's judgment system (judgment.judicial.gov.tw/FJUD, 裁判書查詢) in date windows of at most 500 decisions and reads each decision page; build.py writes one file and one commit per decision in decision-date order and leaves out protected cases.

@@ -1,0 +1,11 @@
+{
+  "path": "taiwan/national/caselaw",
+  "name": "Taiwan: case law",
+  "language": "zh-Hant",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "tw/national/caselaw",
+  "coverage": "8,336 interpretations and decisions of 司法院大法官, 憲法法庭, 最高法院 and 最高行政法院, one file and one commit each, dated the decision day",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
